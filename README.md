@@ -12,5 +12,5 @@ Senior Data Analyst in Austin, TX, with a finance background and a focus on cred
 | Project | What it shows |
 |---|---|
 | [credit-risk-threshold](https://github.com/joeyrdiaz/credit-risk-threshold) | A Lending Club default model judged by expected cost and calibration. On 283,026 out of time loans, a calibrated LightGBM set at a cost based threshold cut the default rate on approved loans from 14.9% to 9.2%. |
-| Project B (coming soon) | Causal study of short term rentals and Austin rents on public open data. |
+| [austin-str-rents](https://github.com/joeyrdiaz/austin-str-rents) | Did Austin's 2025 short term rental rules move rents? A DiD and event study on 36 ZIPs that shows why a significant +1.9% is a pre-trend, not a policy effect. |
 | Project C (coming soon) | Grounded LLM research assistant with faithfulness evals on public documents. |
